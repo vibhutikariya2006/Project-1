@@ -1,0 +1,162 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.header{
+    width: 100%;
+    height: 200px;
+   
+    background-color: #F0F3F2;
+    display: flex;
+    
+}
+.header .text{
+    width: 50%;
+    height: inherit;
+    align-items: start;
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+.header .text .input{
+    width: 350px;
+    height: 30px;
+    border: solid grey 1px;
+    border-radius: 5px;
+    background-color: white;
+    color: gray;
+    display: flex;
+    gap: 100px;
+    margin-top: 20px;
+    padding: 5px;
+}
+.header .img{
+    width: 50%;
+    height: inherit;
+    align-items: end;
+}
+.header .img img{
+    height: inherit;
+    padding-left: 550px;
+    padding-bottom: 5px;
+}
+
+.middle{
+     width: 100%;
+    height: 1500px;
+  
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+}
+.middle .top{
+    width: inherit;
+    height: 50px;
+    display: flex;
+    justify-content: space-between;
+    padding: 10px;
+}
+.middle .top .box{
+    display: flex;
+    gap: 50px;
+}
+
+.middle .top .box .box-1{
+    width: 100px;
+    height: 30px;
+     border: solid grey 1px;
+    border-radius: 5px;
+    color: gray;
+    display: flex;
+    justify-content: space-between;
+    padding: 5px;
+}
+.middle .top .box .box-2{
+    width: 180px;
+    height: 30px;
+     border: solid grey 1px;
+    border-radius: 5px;
+    color: gray;
+    display: flex;
+    justify-content: space-between;
+    padding: 5px;
+}
+.middle .body{
+     width: inherit;
+    height: 800px;
+    display: flex;
+    padding: 70px;
+    flex-wrap: wrap;
+    padding-left: 100px;
+
+}
+
+.middle .body .main1{
+    width: 400px;
+    height: 430px;
+    border: solid gray 1px;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    padding: 5px;
+    margin: 10px;
+}
+.middle .body .main1 .button-1{
+    width: 40px;
+    height: 20px;
+    border-radius: 5px;
+    text-align: center;
+    background-color: red;
+    color: white;
+    font-weight: 800;
+}
+.middle .body .main1 .button-2{
+    width: 40px;
+    height: 20px;
+    border-radius: 5px;
+    text-align: center;
+    background-color: green;
+    color: white;
+    font-weight: 800;
+}
+.middle .body .main1 .button-3{
+    width: 150px;
+    height: 20px;
+    border-radius: 5px;
+    text-align: center;
+    background-color: red;
+    color: white;
+    font-weight: 800;
+    margin-bottom: 25px;
+    margin-top: 5px;
+}
+.middle .body .main1 .space{
+    margin-top: 20px;
+}
+.middle .body .main1 img{
+    height: 250px;
+}
+.middle .body .main1 .star{
+    display: flex;
+}
+.middle .body .main1 .star i{
+   color: #FFC30E;
+}
+.middle .body .main1 .end{
+    display: flex;
+    justify-content: space-between;
+}
+.middle .body .main1 .end .button{
+    width: 70px;
+    height: 20px;
+    border-radius: 5px;
+    text-align: center;
+    background-color: green;
+    color: white;
+    font-weight: 800;
+}
+.middle .body .main1 .empty{
+    height: 100px;
+} 
